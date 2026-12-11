@@ -2,6 +2,7 @@
 
 # dependencies
 /node_modules
+node_modules/
 /.pnp
 .pnp.*
 .yarn/*
@@ -12,13 +13,21 @@
 
 # testing
 /coverage
+playwright-report/
+test-results/
 
-# next.js
+# next.js & build outputs
 /.next/
+.next/
 /out/
-
-# production
 /build
+dist/
+
+# pwa service worker generated files
+public/sw.js*
+public/swe-worker-*.js*
+apps/web/public/sw.js*
+apps/web/public/swe-worker-*.js*
 
 # misc
 .DS_Store

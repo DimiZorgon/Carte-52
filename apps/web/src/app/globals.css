@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-mono: var(--font-mono), ui-monospace, monospace;
+}
+
+:root {
+  --bg-rail: #0B1410;
+  --bg-table: #0F3122;
+  --bg-felt-elevated: #143D2B;
+  --bg-chrome: #131E19;
+  --bg-card-paper: #FAF8F3;
+  --bg-card-paper-end: #EFECE3;
+  --ink: #F2EFE8;
+  --ink-muted: #B7C4BC;
+  --ink-card: #131A16;
+  --gold: #D4AF37;
+  --gold-trim: #C7A243;
+  --card-red: #B82D2D;
+  --danger-text: #F2B8B5;
+  --hairline: rgba(242, 239, 232, 0.14);
+  --hairline-gold: rgba(199, 162, 67, 0.42);
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    background-color: var(--bg-rail);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.felt-table-surface {
+  background-color: var(--bg-table);
+  border: 1px solid var(--hairline-gold);
+}
+
+.felt-matte-surface {
+  background-color: var(--bg-table);
+  border: 1px solid var(--hairline-gold);
+}
+
+.felt-matte-deep {
+  background-color: var(--bg-rail);
+}
+
+.poker-chrome {
+  background-color: var(--bg-chrome);
+  border: 1px solid var(--hairline);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.touch-none-table {
+  touch-action: none;
+  overscroll-behavior: none;
+}
